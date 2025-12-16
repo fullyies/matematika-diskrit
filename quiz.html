@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Matematika Diskrit: Quiz</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ <header>
+ <nav>
+ <div class="navbar-brand">
+ <a href="index.html">Matematika Diskrit</a>
+ </div>
+ <ul>
+ <li><a href="index.html">Home</a></li>
+ <li><a href="hum.html">Penjelasan Materi</a></li>
+ <li><a href="kalkulator.html">Kalkulator</a></li>
+ <li><a href="quiz.html" class="active">Contoh Soal / Quiz</a></li>
+ </ul>
+ </nav>
+ </header>
+
+ <main>
+ <!-- Bagian Contoh Soal / Quiz -->
+ <!-- Card Menu -->
+<section id="quiz-menu">
+  <div class="quiz-card" data-quiz="multigraf">Quiz Multigraf</div>
+  <div class="quiz-card" data-quiz="path">Quiz Path</div>
+  <div class="quiz-card" data-quiz="connectivity">Quiz Connectivity</div>
+</section>
+
+<!-- Quiz Area -->
+<section id="quiz-area" style="display:none;">
+  <h2 id="quiz-title"></h2>
+
+  <div id="quiz-question"></div>
+
+  <div id="quiz-options"></div>
+
+  <button id="next-btn">Next</button>
+</section>
+
+ </main>
+
+ <footer>
+ <p>&copy; 2025 Kelompok 7. Tugas Matematika Diskrit.</p>
+ </footer>
+
+ <script src="scriptq.js"></script>
+</body>
+</html>

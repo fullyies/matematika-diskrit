@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Matematika Diskrit: Kalkulator</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ <header>
+ <nav>
+ <div class="navbar-brand">
+ <a href="index.html">Matematika Diskrit</a>
+ </div>
+ <ul>
+ <li><a href="index.html">Home</a></li>
+ <li><a href="hum.html">Penjelasan Materi</a></li>
+ <li><a href="kalkulator.html" class="active">Kalkulator</a></li>
+ <li><a href="quiz.html">Contoh Soal / Quiz</a></li>
+ </ul>
+ </nav>
+ </header>
+
+ <main class="container">
+  <section class="hero-section small">
+    <h1>Kalkulator Interaktif</h1>
+    <p>Gunakan alat di bawah untuk menganalisis Multigraf, Path, dan Konektivitas. Format edge: <code>A-B</code> (tak berarah) atau <code>A->B</code> (berarah). Pisah dengan koma.</p>
+  </section>
+
+  <!-- ===== Multigraf ===== -->
+  <section class="cards">
+    <article class="card">
+      <h2>🔗 Multigraf</h2>
+      <p class="muted">Masukkan daftar edge (mis. <code>A-B, A-B, B->C</code>)</p>
+      <textarea id="mgInput" placeholder="Contoh: A-B, A-B, B->C"></textarea>
+      <div class="row">
+        <button id="mgBtn">Hitung Multigraf</button>
+        <button id="mgClear" class="ghost">Kosongkan</button>
+      </div>
+      <div class="result" id="mgResult"><pre id="mgResultText">Hasil akan tampil di sini...</pre></div>
+    </article>
+
+  <!-- ===== Path ===== -->
+    <article class="card">
+      <h2>🛤️ Path (Urutan)</h2>
+      <p class="muted">Masukkan urutan edge berurutan (mis. <code>A-B, B-C, C-D</code>) untuk cek Walk / Trail / Simple Path / Cycle</p>
+      <textarea id="pathInput" placeholder="Contoh: A-B, B-C, C-D"></textarea>
+      <div class="row">
+        <button id="pathBtn">Cek Path</button>
+        <button id="pathClear" class="ghost">Kosongkan</button>
+      </div>
+      <div class="result" id="pathResult"><pre id="pathResultText">Hasil akan tampil di sini...</pre></div>
+    </article>
+
+  <!-- ===== Connectivity ===== -->
+    <article class="card">
+      <h2>🔎 Konektivitas</h2>
+      <p class="muted">Masukkan daftar edge (berarah/tak berarah). Deteksi otomatis: connected / strongly / weakly / not connected.</p>
+      <textarea id="connInput" placeholder="Contoh: A->B, B->C, C-A atau A-B, B-C"></textarea>
+      <div class="row">
+        <button id="connBtn">Cek Konektivitas</button>
+        <button id="connClear" class="ghost">Kosongkan</button>
+      </div>
+      <div class="result" id="connResult"><pre id="connResultText">Hasil akan tampil di sini...</pre></div>
+    </article>
+  </section>
+
+  <section class="notes">
+    <p class="muted small">Petunjuk: gunakan huruf (A..Z) atau angka untuk simpul. Gunakan tanda <code>-></code> untuk edge berarah, dan <code>-</code> untuk edge tak berarah. Pisahkan setiap edge pakai koma.</p>
+  </section>
+ </main>
+
+ <footer>
+ <p>&copy; 2025 Kelompok 7. Tugas Matematika Diskrit.</p>
+ </footer>
+
+ <script src="script.js"></script>
+</body>
+</html>
